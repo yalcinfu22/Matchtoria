@@ -5,7 +5,7 @@ A match-3 puzzle prototype built with **C# and Unity** as a **two-person Dream G
 The project focuses on gameplay class responsibilities: board, tile and level objects hold game state and rules, while timestamped commands connect board resolution to animation playback.
 
 <p align="center">
-  <img src="docs/media/match3-demo.gif" alt="Matchtoria gameplay demo" width="360">
+  <img src="docs/media/match3-demo.gif" alt="Matchtoria gameplay demo" width="320">
 </p>
 
 The demo shows Dream Games visual assets. The original sprite assets are excluded from this public repository. A fresh checkout generates simple placeholder graphics for running the game locally.
