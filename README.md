@@ -5,7 +5,7 @@ Swap tiles to make matches, clear boxes, vases and stones with rockets, TNT and 
 your moves run out.
 
 > [!WARNING]
-> **This is a prototype**, not a finished game. For example, swapping two special tiles together is not finished yet.
+> **This is a prototype** with filler assets, not a finished game. For example, swapping two special tiles together is not finished yet.
 
 <p align="center">
   <img src="docs/media/match3-demo.gif" width="280" alt="A Matchtoria level in play">
