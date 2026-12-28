@@ -22,6 +22,11 @@ your moves run out.
 | **Libraries** | DOTween, Newtonsoft JSON, Input System, uGUI (TextMesh Pro), URP |
 | **Screen** | 9:16 portrait (Game view e.g. 1080x1920) |
 
+## Under the hood
+
+- **Architecture:** the rules for swaps, matches and falls run in plain C# classes such as [`BoardModel`](Assets/Scripts/Models/BoardModel.cs), not in MonoBehaviours. They produce timestamped commands, and [`BoardView`](Assets/Scripts/Views/BoardView.cs) plays them back with DOTween.
+- **Tests:** 100+ NUnit test cases in [`Tests/PureLogic`](Tests/PureLogic) cover swaps, matches, falls, damage and pooling.
+
 ## How to play
 
 1. Open the project with Unity 6000.6.4f1. Placeholder art is created on the first import.
