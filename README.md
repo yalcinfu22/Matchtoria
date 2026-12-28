@@ -6,11 +6,13 @@ your moves run out.
 
 > [!WARNING]
 > **This is a prototype** with filler assets, not a finished game. For example, swapping two special tiles together is not finished yet.
+>
+> The art shown in the clip belongs to Dream Games. Its asset files are **not in this repository** or its commit history;
+> a fresh checkout uses simple filler art instead.
 
 <p align="center">
   <img src="docs/media/match3-demo.gif" width="280" alt="A Matchtoria level in play">
 </p>
-<p align="center"><sub>The art in this demo belongs to Dream Games and is not in this repository. A fresh checkout runs with simple placeholder art.</sub></p>
 
 | | |
 |---|---|
